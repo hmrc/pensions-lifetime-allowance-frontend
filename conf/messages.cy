@@ -83,15 +83,15 @@ pla.pensionsTakenBefore.errors.mandatoryError.IndividualProtection2016    = Dewi
 pla.pensionsTakenBefore.errors.mandatoryError.IndividualProtection2016LTA = Dewiswch ’Iawn’ os cawsoch incwm o unrhyw un o’ch pensiynau cyn 6 Ebrill 2006
 
 ## IP14 Pensions Taken Before ##
-pla.ip14PensionsTakenBefore.question = Beth oedd gwerth y pensiynau hyn ar 5 Ebrill 2014?
+pla.ip14PensionsTakenBefore.question = Ar 5 Ebrill 2014, beth yw gwerth y pensiynau a gymerwyd gennych cyn 6 Ebrill 2006?
 pla.ip14PensionsTakenBefore.step.2   = Cyfrifwch y swm blynyddol yr oeddech yn gallu’i gael o’r pensiynau hyn (y gyfradd flynyddol) ar 5 Ebrill 2014.
 
 pla.pensionsTakenBefore.errors.mandatoryError.IndividualProtection2014    = Dewiswch ’Iawn’ os cawsoch incwm o unrhyw un o’ch pensiynau cyn 6 Ebrill 2006
 pla.pensionsTakenBefore.errors.mandatoryError.IndividualProtection2014LTA = Dewiswch ’Iawn’ os cawsoch incwm o unrhyw un o’ch pensiynau cyn 6 Ebrill 2006
 
 ## Pensions Worth Before ##
-pla.pensionsWorthBefore.title        = Beth oedd gwerth y pensiynau hyn ar 5 Ebrill 2016?
-pla.pensionsWorthBefore.question     = Beth oedd gwerth y pensiynau hyn ar 5 Ebrill 2016?
+pla.pensionsWorthBefore.title        = Ar 5 Ebrill 2016, beth yw gwerth y pensiynau a gymerwyd gennych cyn 6 Ebrill 2006?
+pla.pensionsWorthBefore.question     = Ar 5 Ebrill 2016, beth yw gwerth y pensiynau a gymerwyd gennych cyn 6 Ebrill 2006?
 pla.pensionsWorthBefore.help         = Sut i gyfrifo’r swm
 pla.pensionsWorthBefore.hint         = Er enghraifft, £10,000 neu £100,000.00
 pla.pensionsWorthBefore.para.1       = Os na chawsoch incwm o unrhyw bensiwn arall er 6 Ebrill 2006:
@@ -104,8 +104,8 @@ pla.pensionsWorthBefore.bullet.2     = mae gennych bensiwn a godir o’r gronfa
 pla.pensionsWorthBefore.para.3       = Darganfyddwch sut yn
 pla.pensionsWorthBefore.helpLinkText = yr arweiniad technegol hwn ar werthuso’ch pensiynau
 
-pla.pensionsWorthBefore.amount.errors.mandatoryError.IndividualProtection2016    = Nodwch, mewn punnoedd, werth y pensiynau hyn ar 5 Ebrill 2016
-pla.pensionsWorthBefore.amount.errors.mandatoryError.IndividualProtection2016LTA = Nodwch, mewn punnoedd, werth y pensiynau hyn ar 5 Ebrill 2016
+pla.pensionsWorthBefore.amount.errors.mandatoryError.IndividualProtection2016    = Nodwch werth y pensiynau mewn punnoedd a cheiniogau
+pla.pensionsWorthBefore.amount.errors.mandatoryError.IndividualProtection2016LTA = Nodwch werth y pensiynau mewn punnoedd a cheiniogau
 pla.pensionsWorthBefore.amount.errors.notReal.IndividualProtection2016           = Mae’n rhaid i werth y pensiynau hyn fod yn rhif
 pla.pensionsWorthBefore.amount.errors.notReal.IndividualProtection2016LTA        = Mae’n rhaid i werth y pensiynau hyn fod yn rhif
 pla.pensionsWorthBefore.amount.errors.decimal.IndividualProtection2016           = Mae’n rhaid i swm eich pensiwn gynnwys punnoedd a cheiniogau yn unig, er enghraifft £10,000.00
@@ -116,8 +116,8 @@ pla.pensionsWorthBefore.amount.errors.max.IndividualProtection2016              
 pla.pensionsWorthBefore.amount.errors.max.IndividualProtection2016LTA            = Mae’n rhaid i werth y pensiynau hyn ar 5 Ebrill 2016 fod yn £1,000,000,000 neu lai
 
 ## IP14 Pensions Worth Before ##
-pla.pensionsWorthBefore.amount.errors.mandatoryError.IndividualProtection2014    = Nodwch, mewn punnoedd, werth y pensiynau hyn ar 5 Ebrill 2014
-pla.pensionsWorthBefore.amount.errors.mandatoryError.IndividualProtection2014LTA = Nodwch, mewn punnoedd, werth y pensiynau hyn ar 5 Ebrill 2014
+pla.pensionsWorthBefore.amount.errors.mandatoryError.IndividualProtection2014    = Nodwch werth y pensiynau mewn punnoedd a cheiniogau
+pla.pensionsWorthBefore.amount.errors.mandatoryError.IndividualProtection2014LTA = Nodwch werth y pensiynau mewn punnoedd a cheiniogau
 pla.pensionsWorthBefore.amount.errors.notReal.IndividualProtection2014           = Mae’n rhaid i werth y pensiynau hyn fod yn rhif
 pla.pensionsWorthBefore.amount.errors.notReal.IndividualProtection2014LTA        = Mae’n rhaid i werth y pensiynau hyn fod yn rhif
 pla.pensionsWorthBefore.amount.errors.decimal.IndividualProtection2014           = Mae’n rhaid i swm eich pensiwn gynnwys punnoedd a cheiniogau yn unig, er enghraifft £10,000.00
@@ -463,12 +463,12 @@ pla.amends.PensionsTakenBefore.IndividualProtection2014LTA.YesNo            = A 
 pla.amends.PensionsTakenBefore.IndividualProtection2014.YesNo.changeHint    = Newidiwch p’un a gawsoch incwm o unrhyw un o’ch pensiynau cyn 6 Ebrill 2006
 pla.amends.PensionsTakenBefore.IndividualProtection2014LTA.YesNo.changeHint = Newidiwch p’un a gawsoch incwm o unrhyw un o’ch pensiynau cyn 6 Ebrill 2006
 
-pla.amends.PensionsWorthBefore.IndividualProtection2016.Amt               = Beth yw gwerth y pensiynau a gymerwyd gennych cyn 6 Ebrill 2006?
-pla.amends.PensionsWorthBefore.IndividualProtection2016LTA.Amt            = Beth yw gwerth y pensiynau a gymerwyd gennych cyn 6 Ebrill 2006?
+pla.amends.PensionsWorthBefore.IndividualProtection2016.Amt               = Ar 5 Ebrill 2016, beth yw gwerth y pensiynau a gymerwyd gennych cyn 6 Ebrill 2006?
+pla.amends.PensionsWorthBefore.IndividualProtection2016LTA.Amt            = Ar 5 Ebrill 2016, beth yw gwerth y pensiynau a gymerwyd gennych cyn 6 Ebrill 2006?
 pla.amends.PensionsWorthBefore.IndividualProtection2016.Amt.changeHint    = Newidiwch werth y pensiynau a gymerwyd gennych cyn 6 Ebrill 2006
 pla.amends.PensionsWorthBefore.IndividualProtection2016LTA.Amt.changeHint = Newidiwch werth y pensiynau a gymerwyd gennych cyn 6 Ebrill 2006
-pla.amends.PensionsWorthBefore.IndividualProtection2014.Amt               = Beth yw gwerth y pensiynau a gymerwyd gennych cyn 6 Ebrill 2006?
-pla.amends.PensionsWorthBefore.IndividualProtection2014LTA.Amt            = Beth yw gwerth y pensiynau a gymerwyd gennych cyn 6 Ebrill 2006?
+pla.amends.PensionsWorthBefore.IndividualProtection2014.Amt               = Ar 5 Ebrill 2014, beth yw gwerth y pensiynau a gymerwyd gennych cyn 6 Ebrill 2006?
+pla.amends.PensionsWorthBefore.IndividualProtection2014LTA.Amt            = Ar 5 Ebrill 2014, beth yw gwerth y pensiynau a gymerwyd gennych cyn 6 Ebrill 2006?
 pla.amends.PensionsWorthBefore.IndividualProtection2014.Amt.changeHint    = Newidiwch werth y pensiynau a gymerwyd gennych cyn 6 Ebrill 2006
 pla.amends.PensionsWorthBefore.IndividualProtection2014LTA.Amt.changeHint = Newidiwch werth y pensiynau a gymerwyd gennych cyn 6 Ebrill 2006
 
