@@ -19,9 +19,10 @@ package testHelpers.messages.amends
 trait AmendIP14PensionsWorthBeforeViewMessages {
 
   val plaIP14PensionsWorthBeforeTitle =
-    "What were these pensions worth on 5 April 2014? - Check your pension protections and enhancements - GOV.UK"
+    "On 5 April 2014, what was the value of the pensions you took before 6 April 2006? - Check your pension protections and enhancements - GOV.UK"
 
-  val plaIP14PensionsWorthBeforeHeader = "What were these pensions worth on 5 April 2014?"
+  val plaIP14PensionsWorthBeforeHeader =
+    "On 5 April 2014, what was the value of the pensions you took before 6 April 2006?"
 
   val plaIP14PensionsWorthBeforeParaOne = "If you did not get an income from any other pensions since 6 April 2006:"
   val plaIP14PensionsWorthBeforeParaTwo = "You'll need to do a different calculation if either of the following apply:"
