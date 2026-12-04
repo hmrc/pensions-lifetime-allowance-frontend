@@ -83,15 +83,15 @@ pla.pensionsTakenBefore.errors.mandatoryError.IndividualProtection2016    = Sele
 pla.pensionsTakenBefore.errors.mandatoryError.IndividualProtection2016LTA = Select yes if you got an income from any of your pensions before 6 April 2006
 
 ## IP14 Pensions Taken Before ##
-pla.ip14PensionsTakenBefore.question = What were these pensions worth on 5 April 2014?
+pla.ip14PensionsTakenBefore.question = On 5 April 2014, what was the value of the pensions you took before 6 April 2006?
 pla.ip14PensionsTakenBefore.step.2   = Work out the annual amount you were able to receive from these pensions (the annual rate) on 5 April 2014.
 
 pla.pensionsTakenBefore.errors.mandatoryError.IndividualProtection2014    = Select yes if you got an income from any of your pensions before 6 April 2006
 pla.pensionsTakenBefore.errors.mandatoryError.IndividualProtection2014LTA = Select yes if you got an income from any of your pensions before 6 April 2006
 
 ## Pensions Worth Before ##
-pla.pensionsWorthBefore.title        = What were these pensions worth on 5 April 2016?
-pla.pensionsWorthBefore.question     = What were these pensions worth on 5 April 2016?
+pla.pensionsWorthBefore.title        = On 5 April 2016, what was the value of the pensions you took before 6 April 2006?
+pla.pensionsWorthBefore.question     = On 5 April 2016, what was the value of the pensions you took before 6 April 2006?
 pla.pensionsWorthBefore.help         = How to work out the amount
 pla.pensionsWorthBefore.hint         = For example, £10,000 or £100,000.00
 pla.pensionsWorthBefore.para.1       = If you did not get an income from any other pensions since 6 April 2006:
@@ -104,8 +104,8 @@ pla.pensionsWorthBefore.bullet.2     = you have a drawdown pension
 pla.pensionsWorthBefore.para.3       = Find out how in this
 pla.pensionsWorthBefore.helpLinkText = technical guidance on valuing your pensions
 
-pla.pensionsWorthBefore.amount.errors.mandatoryError.IndividualProtection2016    = Enter the amount these pensions were worth in pounds on 5 April 2016
-pla.pensionsWorthBefore.amount.errors.mandatoryError.IndividualProtection2016LTA = Enter the amount these pensions were worth in pounds on 5 April 2016
+pla.pensionsWorthBefore.amount.errors.mandatoryError.IndividualProtection2016    = Enter the value of the pensions in pounds and pence
+pla.pensionsWorthBefore.amount.errors.mandatoryError.IndividualProtection2016LTA = Enter the value of the pensions in pounds and pence
 pla.pensionsWorthBefore.amount.errors.notReal.IndividualProtection2016           = The amount these pensions were worth must be a number
 pla.pensionsWorthBefore.amount.errors.notReal.IndividualProtection2016LTA        = The amount these pensions were worth must be a number
 pla.pensionsWorthBefore.amount.errors.decimal.IndividualProtection2016           = Your pension amount can only include pounds and pence for example £10,000.00
@@ -116,8 +116,8 @@ pla.pensionsWorthBefore.amount.errors.max.IndividualProtection2016              
 pla.pensionsWorthBefore.amount.errors.max.IndividualProtection2016LTA            = The amount these pensions were worth on 5 April 2016 must be £1,000,000,000 or less
 
 ## IP14 Pensions Worth Before ##
-pla.pensionsWorthBefore.amount.errors.mandatoryError.IndividualProtection2014    = Enter the amount these pensions were worth in pounds on 5 April 2014
-pla.pensionsWorthBefore.amount.errors.mandatoryError.IndividualProtection2014LTA = Enter the amount these pensions were worth in pounds on 5 April 2014
+pla.pensionsWorthBefore.amount.errors.mandatoryError.IndividualProtection2014    = Enter the value of the pensions in pounds and pence
+pla.pensionsWorthBefore.amount.errors.mandatoryError.IndividualProtection2014LTA = Enter the value of the pensions in pounds and pence
 pla.pensionsWorthBefore.amount.errors.notReal.IndividualProtection2014           = The amount these pensions were worth must be a number
 pla.pensionsWorthBefore.amount.errors.notReal.IndividualProtection2014LTA        = The amount these pensions were worth must be a number
 pla.pensionsWorthBefore.amount.errors.decimal.IndividualProtection2014           = Your pension amount can only include pounds and pence for example £10,000.00
@@ -463,12 +463,12 @@ pla.amends.PensionsTakenBefore.IndividualProtection2014LTA.YesNo            = Di
 pla.amends.PensionsTakenBefore.IndividualProtection2014.YesNo.changeHint    = Change whether you received an income from any of your pensions before 6 April 2006
 pla.amends.PensionsTakenBefore.IndividualProtection2014LTA.YesNo.changeHint = Change whether you received an income from any of your pensions before 6 April 2006
 
-pla.amends.PensionsWorthBefore.IndividualProtection2016.Amt               = What''s the value of the pensions you took before 6 April 2006?
-pla.amends.PensionsWorthBefore.IndividualProtection2016LTA.Amt            = What''s the value of the pensions you took before 6 April 2006?
+pla.amends.PensionsWorthBefore.IndividualProtection2016.Amt               = On 5 April 2016, what was the value of the pensions you took before 6 April 2006?
+pla.amends.PensionsWorthBefore.IndividualProtection2016LTA.Amt            = On 5 April 2016, what was the value of the pensions you took before 6 April 2006?
 pla.amends.PensionsWorthBefore.IndividualProtection2016.Amt.changeHint    = Change the value of the pensions you took before 6 April 2006
 pla.amends.PensionsWorthBefore.IndividualProtection2016LTA.Amt.changeHint = Change the value of the pensions you took before 6 April 2006
-pla.amends.PensionsWorthBefore.IndividualProtection2014.Amt               = What''s the value of the pensions you took before 6 April 2006?
-pla.amends.PensionsWorthBefore.IndividualProtection2014LTA.Amt            = What''s the value of the pensions you took before 6 April 2006?
+pla.amends.PensionsWorthBefore.IndividualProtection2014.Amt               = On 5 April 2014, what was the value of the pensions you took before 6 April 2006?
+pla.amends.PensionsWorthBefore.IndividualProtection2014LTA.Amt            = On 5 April 2014, what was the value of the pensions you took before 6 April 2006?
 pla.amends.PensionsWorthBefore.IndividualProtection2014.Amt.changeHint    = Change the value of the pensions you took before 6 April 2006
 pla.amends.PensionsWorthBefore.IndividualProtection2014LTA.Amt.changeHint = Change the value of the pensions you took before 6 April 2006
 
