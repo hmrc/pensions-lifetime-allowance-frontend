@@ -4,7 +4,7 @@ object AppDependencies {
 
   import play.sbt.PlayImport.*
 
-  private val bootstrapVersion                  = "10.9.0"
+  private val bootstrapVersion                  = "10.10.0"
   private val playFrontendVersion               = "13.17.0"
   private val mongoPlayVersion                  = "2.14.0"
   private val playConditionalFormMappingVersion = "3.5.0"
